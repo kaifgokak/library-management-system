@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Library Management — Welcome</title>
+  <style>
+    :root{
+      --accent:#0b5cff;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#0f172a;
+      --glass: rgba(255,255,255,0.04);
+    }
+    html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial;}
+    body{background:linear-gradient(120deg,#071b2d 0%, #0b2540 40%, #071425 100%);color:#e6eef8;display:flex;align-items:center;justify-content:center}
+    .container{max-width:1000px;padding:40px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));box-shadow:0 10px 30px rgba(2,6,23,0.6);display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center;}
+    .hero h1{font-size:36px;margin:0 0 8px} .hero p{color:var(--muted);margin:0 0 18px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{background:var(--card);color:#071428;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(2,6,23,0.5)}
+    .btn.secondary{background:transparent;color:#cfe1ff;border:1px solid rgba(255,255,255,0.06)}
+    .panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:12px}
+    .meta{font-size:13px;color:var(--muted);margin-top:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#00c6ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    footer{grid-column:1/-1;text-align:center;color:rgba(255,255,255,0.35);margin-top:18px;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div style="display:flex;gap:12px;align-items:center;margin-bottom:18px">
+        <div class="logo">LM</div>
+        <div>
+          <h1>Library Management</h1>
+          <p class="meta">Beautiful API docs — fully documented endpoints for Authors & Books. Explore, test, and copy cURL samples.</p>
+        </div>
+      </div>
+
+      <p style="max-width:640px">This interactive demo provides a production-like OpenAPI spec, examples, pagination, validation and an H2 console to peek at the data. Ideal for demos and testing.</p>
+
+      <div class="actions" style="margin-top:20px">
+        <a class="btn" href="/swagger-ui/index.html">Open API Docs (Swagger)</a>
+        <a class="btn secondary" href="/h2-console">Open H2 Console</a>
+        <a class="btn secondary" href="/docs">API Usage / Samples</a>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3 style="margin-top:0">Quick Links & Info</h3>
+      <ul style="padding-left:18px;color:var(--muted)">
+        <li>Base URL: <code>http://localhost:8080</code></li>
+        <li>Authors endpoints: <code>/authors</code></li>
+        <li>Books endpoints: <code>/books</code></li>
+        <li>Pagination supported via <code>?page=0&size=10</code></li>
+      </ul>
+
+      <div style="margin-top:14px">
+        <strong>Demo credentials</strong>
+        <div style="font-size:13px;color:var(--muted);margin-top:6px">H2 user: <code>sa</code> — JDBC URL prefilled for convenience.</div>
+      </div>
+    </div>
+
+    <footer>Made with ♥ — Interactive OpenAPI + H2 | Try creating authors and books from Swagger</footer>
+  </div>
+</body>
+</html>
